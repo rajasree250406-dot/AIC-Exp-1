@@ -78,24 +78,34 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
 **INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+  <img width="1600" height="1061" alt="WhatsApp Image 2026-11-29 at 9 20 31 AM (1)" src="https://github.com/user-attachments/assets/2cfeba4a-5daa-43f0-a139-2cc170b56df8" />
+
 
 
   **MODEL GRAPH:**
+  <img width="1536" height="1182" alt="WhatsApp Image 2026-11-29 at 9 20 31 AM (3)" src="https://github.com/user-attachments/assets/087a5fe0-06bd-40a3-82fc-0e0896c985dc" />
+
 
 
   **TABULATION:**
+  <img width="1600" height="1082" alt="WhatsApp Image 2026-11-29 at 9 20 31 AM (2)" src="https://github.com/user-attachments/assets/e9a48f91-18e1-4bd5-b42f-f81488caeceb" />
+
  
 
 **MODEL CALCULATION:**
 
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+  <img width="1536" height="876" alt="WhatsApp Image 2026-11-29 at 9 20 32 AM" src="https://github.com/user-attachments/assets/ad4b9799-cbe7-4749-86c1-315b155b6993" />
+
 
 
   **MODEL GRAPH:**
 
 
   **TABULATION:**
+  <img width="1536" height="1182" alt="WhatsApp Image 2026-11-29 at 9 20 31 AM (3)" src="https://github.com/user-attachments/assets/8db3556e-01a4-4ab4-900a-c76fbeae9dc1" />
+
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
