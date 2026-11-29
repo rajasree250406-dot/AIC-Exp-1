@@ -139,6 +139,7 @@ Choose R1 = 1kΩ, Rf=10kΩ
  
   **LT SPICE**
   **CIRCUIT and Waveform**
+  "C:\Users\acer\Downloads\inverting amplifier cd.pdf"
   
 
 **RESULT:**
