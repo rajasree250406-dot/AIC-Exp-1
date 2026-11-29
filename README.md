@@ -139,7 +139,20 @@ Choose R1 = 1kΩ, Rf=10kΩ
  
   **LT SPICE**
   **CIRCUIT and Waveform**
-  "C:\Users\acer\Downloads\inverting amplifier cd.pdf"
+  <img width="1275" height="1650" alt="inverting amplifier cd_page-0001" src="https://github.com/user-attachments/assets/c9a23d7b-9610-4fe8-bbb7-410fa24d0d0b" />
+
+  
+  <img width="1275" height="1650" alt="inverting amplifier input and output_page-0001" src="https://github.com/user-attachments/assets/f04abd6a-82d5-495e-85b7-48df44fb1f58" />
+
+<img width="1275" height="1650" alt="non inverting amplifier cd_page-0001" src="https://github.com/user-attachments/assets/0b0d6c8e-a09d-4945-a4cc-8ba93a4a156d" />
+
+<img width="1275" height="1650" alt="non inverting amplifier o and p_page-0001" src="https://github.com/user-attachments/assets/70e4f594-6820-4f06-8a65-f66cfe6fc8ac" />
+
+<img width="1275" height="1650" alt="differential amplifier cd_page-0001" src="https://github.com/user-attachments/assets/b1a192fb-5204-4035-ab98-f010e02d56fa" />
+
+<img width="720" height="966" alt="WhatsApp Image 2026-11-01 at 6 51 32 PM" src="https://github.com/user-attachments/assets/58440564-7a3e-49f2-940b-39f8e69cde39" />
+
+
   
 
 **RESULT:**
