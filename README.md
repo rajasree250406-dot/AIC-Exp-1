@@ -88,11 +88,14 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
 
   **TABULATION:**
-  <img width="1600" height="1082" alt="WhatsApp Image 2026-11-29 at 9 20 31 AM (2)" src="https://github.com/user-attachments/assets/e9a48f91-18e1-4bd5-b42f-f81488caeceb" />
+  <img width="1600" height="1082" alt="WhatsApp Image 2026-11-29 at 9 20 31 AM" src="https://github.com/user-attachments/assets/83e0c922-15ff-4ff0-ad5b-5ce254f9229a" />
 
  
 
+
 **MODEL CALCULATION:**
+<img width="1142" height="1600" alt="WhatsApp Image 2026-11-29 at 9 20 35 AM" src="https://github.com/user-attachments/assets/36cc24a5-bc0f-4afd-a065-9bb3ebab29c5" />
+
 
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
@@ -101,20 +104,29 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
 
   **MODEL GRAPH:**
+  <img width="1600" height="1578" alt="WhatsApp Image 2026-11-29 at 9 20 32 AM (1)" src="https://github.com/user-attachments/assets/8c7bdc00-ab50-412d-b4a0-e00c1b943983" />
+
 
 
   **TABULATION:**
-  <img width="1536" height="1182" alt="WhatsApp Image 2026-11-29 at 9 20 31 AM (3)" src="https://github.com/user-attachments/assets/8db3556e-01a4-4ab4-900a-c76fbeae9dc1" />
+  <img width="1600" height="912" alt="WhatsApp Image 2026-11-29 at 9 20 32 AM" src="https://github.com/user-attachments/assets/93e3e1b0-065a-4392-b079-3149358b8b31" />
+
 
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+  <img width="1600" height="1007" alt="WhatsApp Image 2026-11-29 at 9 20 33 AM" src="https://github.com/user-attachments/assets/0e89592d-a043-4efb-a1bb-9118f9333188" />
+
 
 
   **MODEL GRAPH:**
+  <img width="1303" height="1600" alt="WhatsApp Image 2026-11-29 at 9 20 33 AM (1)" src="https://github.com/user-attachments/assets/34dc1ba4-8433-4ebe-942b-d2277bffe955" />
+
 
 
   **TABULATION:**
+  <img width="1600" height="955" alt="WhatsApp Image 2026-11-29 at 9 20 34 AM" src="https://github.com/user-attachments/assets/722d3f65-693b-49fb-bf27-0a36bae83eb7" />
+
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
