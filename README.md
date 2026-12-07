@@ -105,7 +105,8 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
 
   **MODEL GRAPH:**
- <img width="1202" height="1600" alt="WhatsApp Image 2026-12-07 at 2 32 07 PM" src="https://github.com/user-attachments/assets/38d0dec8-7060-4536-a516-0382b997f0d4" />
+<img width="1053" height="1600" alt="WhatsApp Image 2026-12-07 at 2 32 07 PM (2)" src="https://github.com/user-attachments/assets/cbf12092-20cf-4eef-bca2-4220a70f197c" />
+
 
 
 
