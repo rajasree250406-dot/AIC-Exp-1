@@ -150,7 +150,8 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
 <img width="1275" height="1650" alt="non inverting amplifier cd_page-0001" src="https://github.com/user-attachments/assets/0b0d6c8e-a09d-4945-a4cc-8ba93a4a156d" />
 
-<img width="1275" height="1650" alt="non inverting amplifier o and p_page-0001" src="https://github.com/user-attachments/assets/70e4f594-6820-4f06-8a65-f66cfe6fc8ac" />
+<img width="987" height="1280" alt="WhatsApp Image 2026-12-09 at 9 12 02 AM" src="https://github.com/user-attachments/assets/790e8937-6dac-46af-9adf-f7581e71594c" />
+
 
 <img width="1275" height="1650" alt="differential amplifier cd_page-0001" src="https://github.com/user-attachments/assets/b1a192fb-5204-4035-ab98-f010e02d56fa" />
 
